@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="E.S.E-tutomatch-uptc-tsx/public/public/uptc-logo.svg" alt="tutomatch-UPTC — servicios digitales" width="100%" />
+  <img src="E.S.E-tutomatch-uptc-tsx/public/uptc-logo.svg" alt="tutomatch-UPTC — servicios digitales" width="100%" />
 </p>
 
 # TutoMatch UPTC
